@@ -220,8 +220,6 @@ a.chip:hover small { color: var(--dorado); }
   font-weight: 600; font-size: 15px; text-decoration: none;
   color: var(--dorado-oscuro);
 }
-.link::after { content: "↗"; font-weight: 400; transition: transform .25s var(--ease); }
-.link:hover::after { transform: translate(3px, -3px); }
 
 /* ---------- Banda de tecnologías ---------- */
 .band {
